@@ -175,6 +175,9 @@ function ExperienceRow({e}: { e: Experience }) {
                 </div>
             </summary>
             <div className="mt-3 pl-4 border-l border-neutral-100 dark:border-neutral-800">
+                {e.href && (
+                    <p className="text-sm mb-3">{ext(e.href, e.href.replace('https://', ''))}</p>
+                )}
                 {e.roles?.map((r) => (
                     <div key={r.title} className="mb-5 last:mb-0">
                         <div className="flex items-baseline justify-between gap-4">
