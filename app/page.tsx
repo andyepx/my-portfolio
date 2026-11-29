@@ -28,38 +28,38 @@ const ext = (href: string, label: string) => (
 const experiences: Experience[] = [
     {
         company: 'Heidi Health',
-        href: 'https://heidihealth.com',
-        role: 'Engineering Lead',
+        role: 'Engineering Manager',
         dates: '2024 — Present',
         location: 'Melbourne',
         open: true,
         roles: [
             {
-                title: 'Engineering Lead',
-                dates: 'Jul 2026 — Present',
+                title: 'Engineering Manager, Enterprise Programs',
+                dates: 'Aug 2026 — Present',
                 points: [
-                    "Leading the engineering team behind Heidi's cross-organisation enterprise and compliance programs.",
-                    'Driving the design of our new feature flags platform and the migration onto it.',
-                    'Leading the engineering work towards medical device certification and enterprise readiness.',
-                    'Designing CI/CD pipelines for compliant releases, and owning QA strategy and best practices.',
-                    'Working with our largest enterprise customers to design and deliver bespoke solutions that fit Heidi into their workflows.',
+                    'Leading engineering for the enterprise readiness and compliance work that lets Heidi deploy into large health systems.',
+                    'Leading engineering for medical device certification and enterprise readiness.',
+                    "Migrating Heidi's feature flags to LaunchDarkly so each customer gets a controlled, staged rollout.",
+                    'Architected CI/CD pipeline changes for compliant and auditable releases, and defined QA strategy and quality best practices.',
                 ],
             },
             {
-                title: 'Engineering Lead, Integrations',
-                dates: 'Jan 2025 — Jul 2026',
+                title: 'Engineering Manager, Integrations',
+                dates: 'Jan 2025 — Aug 2026',
                 points: [
-                    'Led the team connecting Heidi with EMR and hospital systems across the globe, securely and at scale.',
-                    'Partnered with EMR vendors including Epic, Athena, Veradigm, EMIS and Gentu.',
-                    'Worked directly with enterprise customers to set up and roll out Heidi in their Epic environments.',
-                    'Built API and FHIR-based integrations for reliable, bidirectional clinical data exchange within provider workflows.',
+                    "Led the team that embedded Heidi's AI scribe natively in EHR systems worldwide, making integrations Heidi's main route to clinicians.",
+                    'Delivered native API / FHIR integrations with Epic, Cerner, Athena, eClinicalWorks, Veradigm, EMIS, Magentus and Accuro.',
+                    "Partnered directly with EHR vendors' engineering teams and enterprise health customers through scoping, pilots, go-live and rollout.",
+                    "Owned the architecture of Heidi's core integration framework, cutting the time to launch a new EMR from 6 months to a few weeks.",
+                    'Built and led a team of 15 engineers across integrations and interoperability in 3 time zones.',
                 ],
             },
             {
-                title: 'Senior Frontend Engineer',
-                dates: 'Jun 2024 — Jan 2025',
+                title: 'Senior Front End Engineer, Integrations',
+                dates: 'Jul 2024 — Jan 2025',
                 points: [
-                    "Worked on Heidi's flagship scribe product, and led the front end development of Heidi's integrations.",
+                    'Built the Heidi Scribe Widget and Open API, the embeddable product that lets any EMR add Heidi, adopted by over 50 partners worldwide.',
+                    "Contributed to the frontend architecture of Heidi's core scribe app (React, Next.js, Tailwind).",
                 ],
             },
         ],
@@ -129,7 +129,7 @@ const projects = [
     {
         name: 'Gomoku Studio',
         href: 'https://gomoku.studio',
-        description: "My independent studio: UX and front end work for EMBL-EBI's BioModels, Perth Children's Hospital, Octfolio and Lewi.",
+        description: "Independent studio taking on select client work: EMBL-EBI's BioModels, Perth Children's Hospital and Lewi Software.",
     },
 ];
 
@@ -175,9 +175,6 @@ function ExperienceRow({e}: { e: Experience }) {
                 </div>
             </summary>
             <div className="mt-3 pl-4 border-l border-neutral-100 dark:border-neutral-800">
-                {e.href && (
-                    <p className="text-sm mb-3">{ext(e.href, e.href.replace('https://', ''))}</p>
-                )}
                 {e.roles?.map((r) => (
                     <div key={r.title} className="mb-5 last:mb-0">
                         <div className="flex items-baseline justify-between gap-4">
@@ -200,15 +197,11 @@ export default function Page() {
     return (
         <section>
             <header className="mb-16">
-                <h1 className="font-mono text-5xl font-medium tracking-tighter">Andy Epifani</h1>
+                <h1 className="text-4xl font-bold tracking-tight">Andy Epifani</h1>
                 <p className="mt-6 leading-relaxed text-neutral-700 dark:text-neutral-300">
-                    Engineering Lead at {ext('https://heidihealth.com', 'Heidi Health')} in Melbourne. I lead teams
-                    that take healthcare AI into enterprise environments: integrating with Epic and other EMRs,
-                    rolling out with customers, and building the compliance foundations that let enterprises adopt it.
-                </p>
-                <p className="mt-3 leading-relaxed text-neutral-700 dark:text-neutral-300">
-                    10+ years across startups as a founder, designer and engineer. I still ship my own apps on the
-                    side.
+                    Engineering Manager at {ext('https://heidihealth.com', 'Heidi Health')}, leading the teams that
+                    take Heidi's AI scribe into large health systems, from EHR integrations to enterprise rollouts and
+                    compliance. Previously co-founded Uuvipak, a Techstars-backed startup.
                 </p>
                 <nav className="mt-6 flex flex-wrap gap-4 text-sm font-semibold">
                     {links.map((l) => (

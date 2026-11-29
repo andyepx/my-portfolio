@@ -13,10 +13,10 @@ export const metadata: Metadata = {
         default: 'Andy Epifani',
         template: '%s | Andy Epifani',
     },
-    description: 'Engineering Lead at Heidi Health. Healthcare integrations, enterprise and compliance.',
+    description: 'Engineering Manager at Heidi Health. EHR integrations, enterprise rollouts and compliance.',
     openGraph: {
         title: 'Andy Epifani',
-        description: 'Engineering Lead at Heidi Health. Healthcare integrations, enterprise and compliance.',
+        description: 'Engineering Manager at Heidi Health. EHR integrations, enterprise rollouts and compliance.',
         url: 'https://andyepifani.com',
         siteName: 'Andy Epifani',
         locale: 'en_US',
